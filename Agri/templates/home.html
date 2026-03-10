@@ -1,0 +1,303 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AgriSynapse AI</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+/* Background overlay */
+
+.overlay{
+background: rgba(0,0,0,0.6);
+}
+
+/* Glass UI */
+
+.glass{
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(15px);
+border:1px solid rgba(255,255,255,0.3);
+}
+
+/* 3D hover cards */
+
+.card3d{
+transition:0.4s;
+transform-style:preserve-3d;
+}
+
+.card3d:hover{
+transform: translateY(-12px) scale(1.04);
+box-shadow:0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* Floating icons */
+
+.float{
+position:absolute;
+font-size:40px;
+animation:float 6s infinite ease-in-out;
+}
+
+@keyframes float{
+
+0%{transform:translateY(0px);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0px);}
+
+}
+
+/* Top hero design */
+
+.hero-design{
+background: linear-gradient(180deg, rgba(34,197,94,0.35), rgba(0,0,0,0));
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:300px;
+z-index:0;
+}
+
+</style>
+
+</head>
+
+<body class="bg-cover bg-center text-white"
+style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef');">
+
+<div class="overlay absolute inset-0"></div>
+
+<!-- TOP DESIGN -->
+
+<div class="hero-design"></div>
+
+<!-- FLOATING ICONS -->
+
+<div class="float top-20 left-20">🌾</div>
+<div class="float bottom-20 right-20">🚜</div>
+<div class="float top-40 right-40">🌱</div>
+
+<!-- NAVBAR -->
+
+<nav class="relative z-10 glass p-4 flex justify-between items-center px-10">
+
+<h1 class="text-3xl font-bold">
+🌾 AgriSynapse AI
+</h1>
+
+<div class="flex gap-6 items-center">
+
+<a href="#" class="hover:text-green-300">👨‍🌾 Farmer</a>
+<a href="#" class="hover:text-green-300">🏭 Industry</a>
+<a href="#" class="hover:text-green-300">🛒 Consumer</a>
+<a href="#" class="hover:text-green-300">💰 Investor</a>
+
+<a href="/login/"
+class="bg-green-600 px-6 py-2 rounded-xl hover:bg-green-700">
+Login
+</a>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="relative z-10 h-[600px] flex flex-col justify-center items-center text-center px-6">
+
+<h2 class="text-6xl font-bold mb-6">
+Smart Agriculture Ecosystem
+</h2>
+
+<p class="max-w-3xl text-xl mb-10">
+AgriSynapse AI connects farmers, industries, consumers,
+banks and government schemes into one intelligent
+digital agriculture platform.
+</p>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="relative z-10 py-20 px-10">
+
+<h2 class="text-4xl font-bold text-center mb-16">
+Platform Features
+</h2>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
+
+<div class="glass card3d p-6 text-center rounded-2xl">
+<div class="text-5xl mb-4">🌾</div>
+<h3 class="text-xl font-bold mb-2">Farmers</h3>
+<p>Farmers sell crops and agricultural waste through the platform.</p>
+</div>
+
+<div class="glass card3d p-6 text-center rounded-2xl">
+<div class="text-5xl mb-4">🏭</div>
+<h3 class="text-xl font-bold mb-2">Industries</h3>
+<p>Industries buy agricultural waste for energy and manufacturing.</p>
+</div>
+
+<div class="glass card3d p-6 text-center rounded-2xl">
+<div class="text-5xl mb-4">🛒</div>
+<h3 class="text-xl font-bold mb-2">Consumers</h3>
+<p>Consumers purchase fresh farm products directly.</p>
+</div>
+
+<div class="glass card3d p-6 text-center rounded-2xl">
+<div class="text-5xl mb-4">💰</div>
+<h3 class="text-xl font-bold mb-2">Investors</h3>
+<p>Investors support agriculture innovation and rural projects.</p>
+</div>
+
+<div class="glass card3d p-6 text-center rounded-2xl">
+<div class="text-5xl mb-4">🏦</div>
+<h3 class="text-xl font-bold mb-2">Banks</h3>
+<p>Banks provide loans through AI based credit scoring.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- AGRICULTURE CHALLENGES -->
+
+<section class="relative z-10 py-20 px-10">
+
+<h2 class="text-4xl font-bold text-center mb-16">
+Agriculture Challenges
+</h2>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Low Profit</h3>
+<p>Middlemen reduce farmers income.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Crop Waste</h3>
+<p>Agricultural residues remain unused.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Loan Access</h3>
+<p>Farmers struggle to get bank loans.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Scheme Awareness</h3>
+<p>Farmers miss government support programs.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- AI SOLUTIONS -->
+
+<section class="relative z-10 py-20 px-10">
+
+<h2 class="text-4xl font-bold text-center mb-16">
+AI Solutions
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">AI Credit Scoring</h3>
+<p>AI analyzes farming data to generate credit scores.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Market Intelligence</h3>
+<p>AI predicts crop demand and market trends.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Waste Optimization</h3>
+<p>AI connects industries with agricultural waste.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BENEFITS -->
+
+<section class="relative z-10 py-20 px-10">
+
+<h2 class="text-4xl font-bold text-center mb-16">
+Benefits
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Higher Farmer Income</h3>
+<p>Direct selling increases farmers profits.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Reduced Waste</h3>
+<p>Agricultural waste becomes useful resources.</p>
+</div>
+
+<div class="glass card3d p-6 rounded-xl text-center">
+<h3 class="font-bold text-xl mb-2">Rural Growth</h3>
+<p>Digital agriculture strengthens rural economy.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- IMPACT -->
+
+<section class="relative z-10 py-20 text-center">
+
+<h2 class="text-4xl font-bold mb-12">
+Impact
+</h2>
+
+<div class="flex flex-wrap justify-center gap-10">
+
+<div class="glass p-6 rounded-xl card3d">
+🌾 Increase Farmer Income
+</div>
+
+<div class="glass p-6 rounded-xl card3d">
+🌱 Reduce Agricultural Waste
+</div>
+
+<div class="glass p-6 rounded-xl card3d">
+🚜 Strengthen Rural Economy
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="relative z-10 text-center py-6">
+
+<p>
+© 2026 AgriSynapse AI | Smart Agriculture Platform
+</p>
+
+</footer>
+
+</body>
+</html>
+```
